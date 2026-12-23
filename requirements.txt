@@ -19,7 +19,7 @@ gunicorn==23.0.0
 draftjs-exporter==5.0.0
 et_xmlfile==2.0.0
 filetype==1.2.0
-idna==3.10
+idna==3.15
 laces==0.1.2
 openpyxl==3.1.5
 pillow==11.1.0
